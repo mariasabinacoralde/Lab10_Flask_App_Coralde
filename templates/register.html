@@ -1,0 +1,55 @@
+<!-- Modify the Register Template Layout --> 
+{% extends 'base.html' %} 
+{% block content %} 
+<h2>Create a New Account</h2> 
+<p>Please fill in the details below:</p> 
+<form method="POST"> 
+    {{ form.hidden_tag() }} 
+    <div>{{ form.email.label }}<br>
+
+    Length(max=50)
+])
+<small>{{ form.email.description }}</small>
+    <div>{{ form.password.label }}<br>{{ 
+
+
+{{ form.email(class_="input-field", size=30) }}
+```
+
+**Execute:**
+1. Save the file.
+2. Refresh the Register page.
+3. Inspect the email field.
+
+**Record:**
+- Expected Output: The email field will receive a new CSS class.
+- Actual Output: The email input field was assigned the input-field class.
+- Observation: The class can be used to apply additional CSS styling to the email field.
+
+*Note:* This activity adds a class. It will not visibly change the field unless you define `.input-field` in your CSS.
+
+---
+
+# Activity 18: Print Form Validation Result
+
+**File:** `app.py`
+
+Find your `register()` route and locate:
+
+```python
+if form.validate_on_submit():
+```
+
+Modify the validation section like this:
+
+<CodeBlock language="python" editable>
+if form.validate_on_submit():
+    print("Form submitted!")
+
+    # Continue with your existing registration code
+
+else:
+    print("Validation failed.")<div> 
+    </div>{{ form.submit(class_="btn btn-primary") }}
+</form> 
+{% endblock %} 
